@@ -1,0 +1,7 @@
+strong {
+  color: rgb(0, 255, 132);
+}
+
+div.menu-bar li:hover > ul {
+  display: block;
+}
